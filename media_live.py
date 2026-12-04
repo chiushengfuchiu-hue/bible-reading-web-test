@@ -71,7 +71,7 @@ def enrich(report,data,root,now,fetch_rss=rss,fetch_bytes=fetch):
                         else: detail='RSS 日期尚未到達'
                     except (ValueError,TypeError,OverflowError): detail='RSS 發布日期無法確認'
                 else: detail='RSS 未找到相同節目連結；不代表未排程'
-            if scheduled and status not in ('已公開','檢查失敗'):
+            if scheduled and status not in ('已公開','檢查失敗') and w['release_date'] > now.date().isoformat():
                 status='已排程（本機紀錄）'; detail=local.get('action','')+'；快照 '+snap.get('checked_at','')+'；'+detail
             w['rows'].append(dict(item=name+'即時驗證',status=status,detail=detail))
     report['media_sources']={'youtube_api_configured':bool(key),'rss':{k:('檢查失敗' if k in errors else '成功') for k in FEEDS}}
