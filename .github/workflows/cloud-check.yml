@@ -1,8 +1,18 @@
 name: Bible cloud check (test)
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 22 * * *'
+    - cron: '0 10 * * *'
+    - cron: '30 20 * * 4'
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'cloud-status/**'
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: bible-cloud-check-test
   cancel-in-progress: false
@@ -10,9 +20,11 @@ jobs:
   check:
     if: github.repository == 'chiushengfuchiu-hue/bible-reading-web-test' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -28,6 +40,26 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add cloud-status/latest.json
-          git diff --cached --quiet && exit 0
-          git commit -m 'Update test cloud check report'
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update test cloud check report'
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Package tracked website
+        run: |
+          mkdir -p "$RUNNER_TEMP/bible-site"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/bible-site"
+          rm -rf "$RUNNER_TEMP/bible-site/.github" "$RUNNER_TEMP/bible-site/automation"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/bible-site
+  deploy:
+    needs: check
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy test Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
