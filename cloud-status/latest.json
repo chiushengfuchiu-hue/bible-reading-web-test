@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "scope": "cloud_repository_check",
+  "checked_at": "2026-12-04T18:50:10.062712+08:00",
+  "weeks": [
+    {
+      "week": "四-2026-50",
+      "release_date": "2026-12-04",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "已存在",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "已存在",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "已存在",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "已存在",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "需核對",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2026-51",
+      "release_date": "2026-12-11",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "已存在",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "已存在",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "已存在",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2026-52",
+      "release_date": "2026-12-18",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "已存在",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "已存在",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "已存在",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2027-01",
+      "release_date": "2026-12-25",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "已存在",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "已存在",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2027-02",
+      "release_date": "2027-01-01",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "已存在",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "需核對",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2027-03",
+      "release_date": "2027-01-08",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "已存在",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "需核對",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2027-04",
+      "release_date": "2027-01-15",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "需核對",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "需核對",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2027-05",
+      "release_date": "2027-01-22",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "需核對",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "需核對",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2027-06",
+      "release_date": "2027-01-29",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "需核對",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "需核對",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2027-07",
+      "release_date": "2027-02-05",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "需核對",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "需核對",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    },
+    {
+      "week": "四-2027-08",
+      "release_date": "2027-02-12",
+      "rows": [
+        {
+          "item": "每日讀經進度",
+          "status": "已存在",
+          "detail": "網站資料檔檢查"
+        },
+        {
+          "item": "每日導讀文章",
+          "status": "需核對",
+          "detail": "檢查導讀檔及解析警告"
+        },
+        {
+          "item": "LINE 進度圖片",
+          "status": "需核對",
+          "detail": "檢查索引及兩個圖片檔；非 Pages 線上驗證"
+        },
+        {
+          "item": "導讀影片網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "導讀 Podcast網站連結",
+          "status": "需核對",
+          "detail": "僅檢查 HTTPS 連結，未驗證公開狀態"
+        },
+        {
+          "item": "本機發布快照",
+          "status": "已存在",
+          "detail": "不覆蓋本機快照"
+        }
+      ]
+    }
+  ]
+}
