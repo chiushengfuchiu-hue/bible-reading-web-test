@@ -29,5 +29,5 @@ def check(root, now):
     return dict(schema=1,scope='cloud_repository_check',checked_at=now.isoformat(),weeks=result)
 if __name__=='__main__':
     if os.getenv('GITHUB_ACTIONS')=='true' and os.getenv('GITHUB_REPOSITORY')!='chiushengfuchiu-hue/bible-reading-web-test': raise SystemExit('Test repository only')
-    report=check(ROOT,dt.datetime.now(TZ)); out=ROOT/'cloud-status/latest.json'; out.parent.mkdir(exist_ok=True); tmp=out.with_suffix('.tmp'); tmp.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(out)
+    now=dt.datetime.now(TZ); report=check(ROOT,now); from media_live import enrich; enrich(report,read(ROOT/'data.json'),ROOT,now); out=ROOT/'cloud-status/latest.json'; out.parent.mkdir(exist_ok=True); tmp=out.with_suffix('.tmp'); tmp.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(out)
     print('Checked',len(report['weeks']),'weeks')
