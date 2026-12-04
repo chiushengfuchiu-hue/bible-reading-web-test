@@ -1,11 +1,21 @@
+import time, urllib.error
 import datetime as dt, json, os, re, urllib.request, urllib.parse as up, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 FEEDS={'導讀':'520fefe3-1e30-4024-bcb1-260d1594bdf7','逐節':'28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8','認識':'49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188'}
-def fetch(url):
+def _fetch(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'*/*'}),timeout=15) as r:
         b=r.read(16*1024*1024+1)
     if len(b)>16*1024*1024: raise ValueError('response too large')
     return b
+def fetch(url):
+    for attempt in range(3):
+        try: return _fetch(url)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (408,429,500,502,503,504) or attempt==2: raise
+        except (OSError, TimeoutError):
+            if attempt==2: raise
+        time.sleep(2**(attempt+1))
+
 def vid(u):
     p=up.urlsplit(u or ''); v=''
     if p.hostname=='youtu.be': v=p.path.strip('/')
@@ -73,6 +83,6 @@ def enrich(report,data,root,now,fetch_rss=rss,fetch_bytes=fetch):
                 else: detail='RSS 未找到相同節目連結；不代表未排程'
             if scheduled and status not in ('已公開','檢查失敗') and w['release_date'] > now.date().isoformat():
                 status='已排程（本機紀錄）'; detail=local.get('action','')+'；快照 '+snap.get('checked_at','')+'；'+detail
-            w['rows'].append(dict(item=name+'即時驗證',status=status,detail=detail))
+            w['rows'].append(dict(item=name+'即時驗證',status=status,detail=detail, resource_url=u or ''))
     report['media_sources']={'youtube_api_configured':bool(key),'rss':{k:('檢查失敗' if k in errors else '成功') for k in FEEDS}}
     return report

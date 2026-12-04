@@ -1,0 +1,1 @@
+V1.8.5e 測試站增量升級。覆蓋 admin.html、cloud-check.html、cloud-check.js、automation/check.py、automation/media_live.py、.github/workflows/cloud-check.yml。保留 Pages Actions 模式及 Secrets。手動執行 workflow，確認 check/deploy 成功。舊 JSON 無 resource_url 時不沿用歷史證據，需至少一次新版成功檢查。網路暫時錯誤重試最多三次，403 不重試。歷史成功不代表目前成功。部分 Pages actions 仍保留原版，Node 警告可能仍存在。未修改正式站、LINE 或本機平台。

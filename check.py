@@ -27,7 +27,23 @@ def check(root, now):
         result.append(dict(week=wid,release_date=w['release_date'],rows=rows))
     if not result: raise ValueError('找不到適用周次')
     return dict(schema=1,scope='cloud_repository_check',checked_at=now.isoformat(),weeks=result)
+def retain_evidence(report, previous):
+    old={(w['week'],r['item'],r.get('resource_url')):r for w in previous.get('weeks',[]) for r in w.get('rows',[]) if r.get('resource_url')}
+    for w in report['weeks']:
+        for r in w['rows']:
+            if r['status'] in ('已公開','RSS 已收錄'):
+                r['last_verified_at']=report['checked_at']
+            elif r['status']=='檢查失敗' and r.get('resource_url'):
+                prior=old.get((w['week'],r['item'],r['resource_url']),{})
+                if prior.get('last_verified_at'):
+                    r['last_verified_at']=prior['last_verified_at']
+                    r['detail']+='；上次成功確認：'+prior['last_verified_at']+'（僅供參考，非目前狀態）'
+    return report
+
 if __name__=='__main__':
     if os.getenv('GITHUB_ACTIONS')=='true' and os.getenv('GITHUB_REPOSITORY')!='chiushengfuchiu-hue/bible-reading-web-test': raise SystemExit('Test repository only')
-    now=dt.datetime.now(TZ); report=check(ROOT,now); from media_live import enrich; enrich(report,read(ROOT/'data.json'),ROOT,now); out=ROOT/'cloud-status/latest.json'; out.parent.mkdir(exist_ok=True); tmp=out.with_suffix('.tmp'); tmp.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(out)
+    now=dt.datetime.now(TZ); report=check(ROOT,now); from media_live import enrich; enrich(report,read(ROOT/'data.json'),ROOT,now); out=ROOT/'cloud-status/latest.json'; out.parent.mkdir(exist_ok=True);
+    try: previous=read(out)
+    except (OSError,ValueError): previous={}
+    retain_evidence(report,previous); tmp=out.with_suffix('.tmp'); tmp.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(out)
     print('Checked',len(report['weeks']),'weeks')
