@@ -1,0 +1,1 @@
+V1.8.5b 測試站增量升級。覆蓋 admin.html、cloud-check.html、cloud-check.js、automation/check.py、.github/workflows/cloud-check.yml；新增 automation/media_live.py。不要覆蓋 admin.js 或本機快照。選用 GitHub Actions repository secret YOUTUBE_API_KEY（YouTube Data API v3）；未設定仍可查 RSS。手動執行原工作流程。若 Pages 未更新，下載 artifact 並手動上傳 cloud-status/latest.json。公開 API 無法確認私人排程；RSS 收錄不代表播放成功。測試使用模擬 API/RSS，尚未實際連線驗收。
