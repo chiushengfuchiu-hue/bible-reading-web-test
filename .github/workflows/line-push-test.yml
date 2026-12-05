@@ -15,11 +15,19 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, json, urllib.request, urllib.error, re
-          token = os.environ.get('LINE_CHANNEL_ACCESS_TOKEN', '')
-          group = os.environ.get('LINE_GROUP_ID', '')
-          if not token or not re.fullmatch(r'C[0-9a-fA-F]{32}', group):
-              raise SystemExit('Missing token or invalid group ID secret')
-          payload = {'to': group, 'messages': [{'type': 'text', 'text': '四年精讀聖經運動\nV1.8.6a 雲端自動推播測試\n這是私人群組測試訊息，請勿轉發。'}]}
+          token = os.environ.get('LINE_CHANNEL_ACCESS_TOKEN', '').strip()
+          group = os.environ.get('LINE_GROUP_ID', '').strip()
+          if not token:
+              raise SystemExit('[ERROR] LINE_CHANNEL_ACCESS_TOKEN is empty')
+          print('[OK] LINE token loaded (not displayed)', flush=True)
+          if not group:
+              raise SystemExit('[ERROR] LINE_GROUP_ID is empty')
+          print('[OK] LINE group ID loaded (not displayed)', flush=True)
+          if not re.fullmatch(r'C[0-9a-fA-F]{32}', group):
+              raise SystemExit(f'[ERROR] Group ID format invalid: length={len(group)}, starts with C={group.startswith("C")}; expected C plus 32 hex characters')
+          print('[OK] Group ID format valid', flush=True)
+          print('[INFO] Calling LINE Messaging API', flush=True)
+          payload = {'to': group, 'messages': [{'type': 'text', 'text': '四年精讀聖經運動\nV1.8.6a1 雲端自動推播測試\n這是私人群組測試訊息，請勿轉發。'}]}
           req = urllib.request.Request('https://api.line.me/v2/bot/message/push', data=json.dumps(payload).encode(), headers={'Authorization': 'Bearer '+token, 'Content-Type': 'application/json'}, method='POST')
           try:
               with urllib.request.urlopen(req, timeout=30) as response:
