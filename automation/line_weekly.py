@@ -1,4 +1,5 @@
 import datetime as dt
+import uuid
 import json, os, re, urllib.request, urllib.error, urllib.parse
 from check import ROOT, TZ, read, check
 from media_live import enrich
@@ -36,7 +37,10 @@ def main():
     if os.getenv('GITHUB_REPOSITORY')!=REPO or os.getenv('GITHUB_REF')!='refs/heads/main': raise SystemExit('Test main only')
     token=os.getenv('LINE_CHANNEL_ACCESS_TOKEN','').strip(); group=os.getenv('LINE_GROUP_ID','').strip()
     if not token or not re.fullmatch(r'C[0-9a-fA-F]{32}',group): raise SystemExit('Invalid LINE secrets')
-    now=dt.datetime.now(TZ); data=read(ROOT/'data.json'); report=check(ROOT,now); enrich(report,data,ROOT,now)
+    now=dt.datetime.now(TZ)
+    if os.getenv('GITHUB_EVENT_NAME')=='schedule' and (now.weekday()!=4 or now.hour<4 or (now.hour==4 and now.minute<30)):
+        raise SystemExit('Scheduled run outside Friday delivery window; use manual run')
+    data=read(ROOT/'data.json'); report=check(ROOT,now); enrich(report,data,ROOT,now)
     w=max((w for w in data['weeks'] if w['plan']=='四' and w['release_date']<=now.date().isoformat()),key=lambda w:w['release_date']); wid=w['id']
     manifest={}; image_ok=False; deployed=False
     try:
@@ -55,9 +59,15 @@ def main():
     except Exception: print('Deployed image not confirmed')
     messages=build(data,report,now,manifest,deployed,image_ok)
     payload={'to':group,'messages':messages}
-    req=urllib.request.Request('https://api.line.me/v2/bot/message/push',data=json.dumps(payload,ensure_ascii=False).encode(),headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'},method='POST')
+    # Stable retry key for automatic delivery; manual runs intentionally allow resending.
+    scheduled=os.getenv('GITHUB_EVENT_NAME')=='schedule'
+    retry_key=str(uuid.uuid5(uuid.NAMESPACE_URL, REPO+'|'+wid+'|'+('ready' if len(messages)>1 else 'diagnostic'))) if scheduled else str(uuid.uuid4())
+    req=urllib.request.Request('https://api.line.me/v2/bot/message/push',data=json.dumps(payload,ensure_ascii=False).encode(),headers={'Authorization':'Bearer '+token,'Content-Type':'application/json','X-Line-Retry-Key':retry_key},method='POST')
     try:
         with urllib.request.urlopen(req,timeout=30) as r: print('LINE HTTP',r.status,'messages',len(messages))
-    except urllib.error.HTTPError as e: raise SystemExit('LINE HTTP '+str(e.code))
+    except urllib.error.HTTPError as e:
+        if e.code==409 and e.headers.get('x-line-accepted-request-id'):
+            print('LINE already accepted this retry key; duplicate skipped')
+        else: raise SystemExit('LINE HTTP '+str(e.code))
     if len(messages)==1: print('Only diagnostic summary sent; resources not ready')
 if __name__=='__main__': main()
