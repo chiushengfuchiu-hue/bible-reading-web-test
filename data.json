@@ -8310,7 +8310,11 @@
       "start": "2026-12-13",
       "release_date": "2026-12-11",
       "week_id": "四-2026-51",
-      "text": ""
+      "text": "",
+      "scheduled_guide": {
+        "video_id": "wiASQy_k6OY",
+        "publish_at": "2026-12-10T20:00:00+00:00"
+      }
     },
     {
       "id": "四-2026-52",
@@ -8365,7 +8369,11 @@
       "start": "2026-12-20",
       "release_date": "2026-12-18",
       "week_id": "四-2026-52",
-      "text": ""
+      "text": "",
+      "scheduled_guide": {
+        "video_id": "a1w1tOc_euo",
+        "publish_at": "2026-12-17T20:00:00+00:00"
+      }
     },
     {
       "id": "四-2027-01",
@@ -8418,7 +8426,11 @@
       "start": "2026-12-27",
       "release_date": "2026-12-25",
       "week_id": "四-2027-01",
-      "text": ""
+      "text": "",
+      "scheduled_guide": {
+        "video_id": "CS9Tq1rGml8",
+        "publish_at": "2026-12-24T20:00:00+00:00"
+      }
     },
     {
       "id": "四-2027-02",
@@ -8470,7 +8482,11 @@
       "start": "2027-01-03",
       "release_date": "2027-01-01",
       "week_id": "四-2027-02",
-      "text": ""
+      "text": "",
+      "scheduled_guide": {
+        "video_id": "DfyKOW4ibXI",
+        "publish_at": "2026-12-31T20:00:00+00:00"
+      }
     },
     {
       "id": "四-2027-03",
