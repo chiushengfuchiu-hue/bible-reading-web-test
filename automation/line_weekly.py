@@ -5,6 +5,11 @@ from media_live import enrich
 BASE='https://chiushengfuchiu-hue.github.io/bible-reading-web-test/'
 REPO='chiushengfuchiu-hue/bible-reading-web-test'
 
+def share_entry(w):
+    params = {'week': w['id'], 'env': 'test', 'route': 'bible-e2'}
+    url = 'https://liff.line.me/2012903874-PMoGSofC/?' + urllib.parse.urlencode(params)
+    return {'type': 'text', 'text': f"【{w['year']} 年第 {w['week']} 週｜LINE 分享入口】\n點選下方網址，開啟原版分享預覽頁面。\n確認進度圖片及互動卡片後，點選分享到 LINE 群組。\n目前僅供私人群組測試。\n" + url}
+
 def build(data, report, now, manifest, deployed, image_ok):
     w=max((w for w in data['weeks'] if w['plan']=='四' and w['release_date']<=now.date().isoformat()),key=lambda w:w['release_date'])
     wid=w['id']; assert re.fullmatch(r'四-20\d{2}-\d{2}',wid)
@@ -19,10 +24,9 @@ def build(data, report, now, manifest, deployed, image_ok):
     if issues: summary+='\n請先核對：'+ '、'.join(r['item'] for r in issues)
     messages=[{'type':'text','text':summary}]
     if issues: return messages
-    url=BASE+'index.html?'+urllib.parse.urlencode({'week':wid})
     pic=BASE+'progress/'+urllib.parse.quote(wid,safe='')+'/'+manifest['rev']
     messages.append({'type':'image','originalContentUrl':pic+'.jpg','previewImageUrl':pic+'-preview.jpg'})
-    messages.append({'type':'flex','altText':'私人測試｜四年精讀聖經運動 '+title,'contents':{'type':'bubble','header':{'type':'box','layout':'vertical','backgroundColor':'#234C40','contents':[{'type':'text','text':'四年精讀聖經運動','color':'#FFFFFF','weight':'bold','wrap':True},{'type':'text','text':title,'color':'#FFFFFF','size':'xl','weight':'bold'}]},'body':{'type':'box','layout':'vertical','spacing':'sm','contents':[{'type':'text','text':d['date'][5:]+' '+d['reading'],'wrap':True,'size':'sm'} for d in w['days']]},'footer':{'type':'box','layout':'vertical','contents':[{'type':'button','style':'primary','color':'#234C40','action':{'type':'uri','label':'開啟本週讀經資源','uri':url}}]}}})
+    messages.append(share_entry(w))
     return messages
 
 def get(url, method='GET'):
