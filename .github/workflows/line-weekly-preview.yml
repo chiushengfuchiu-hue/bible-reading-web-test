@@ -1,6 +1,8 @@
 name: LINE weekly preview (private group)
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '30 20 * * 4'
 permissions:
   contents: read
 concurrency:
