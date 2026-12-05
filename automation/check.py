@@ -42,7 +42,10 @@ def retain_evidence(report, previous):
 
 if __name__=='__main__':
     if os.getenv('GITHUB_ACTIONS')=='true' and os.getenv('GITHUB_REPOSITORY')!='chiushengfuchiu-hue/bible-reading-web-test': raise SystemExit('Test repository only')
-    now=dt.datetime.now(TZ); report=check(ROOT,now); from media_live import enrich; enrich(report,read(ROOT/'data.json'),ROOT,now); out=ROOT/'cloud-status/latest.json'; out.parent.mkdir(exist_ok=True);
+    now=dt.datetime.now(TZ); report=check(ROOT,now); from media_live import enrich; data=read(ROOT/'data.json'); enrich(report,data,ROOT,now); old=read(ROOT/'data.json');
+    if data!=old:
+        target=ROOT/'data.json'; temp=target.with_suffix('.tmp'); temp.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8'); temp.replace(target)
+    out=ROOT/'cloud-status/latest.json'; out.parent.mkdir(exist_ok=True);
     try: previous=read(out)
     except (OSError,ValueError): previous={}
     retain_evidence(report,previous); tmp=out.with_suffix('.tmp'); tmp.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(out)
