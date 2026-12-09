@@ -6128,7 +6128,7 @@
       "days": [
         {
           "date": "2026-03-22",
-          "reading": "約翰福音 第11章44-58節",
+          "reading": "約翰福音 第11章44-57節",
           "day_id": "四-2026-13:2026-03-22"
         },
         {
@@ -6296,7 +6296,7 @@
       "days": [
         {
           "date": "2026-04-12",
-          "reading": "帖前 第15章",
+          "reading": "帖前 第5章",
           "day_id": "四-2026-16:2026-04-12"
         },
         {
@@ -6732,6 +6732,7 @@
         "逐節註解 Podcast 2": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/df69d5ad-e425-4a5e-bdf5-761f5ba44cae"
       },
       "books": [
+        "列王紀上",
         "歌羅西書"
       ],
       "start": "2026-05-31",
@@ -6786,7 +6787,9 @@
         "導讀影片": "https://www.youtube.com/watch?v=rXG_h3MtnCE",
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/d5c77fb7-625c-4288-a1da-db5925010791"
       },
-      "books": [],
+      "books": [
+        "列王紀上"
+      ],
       "start": "2026-06-07",
       "release_date": "2026-06-05",
       "week_id": "四-2026-24",
@@ -6840,7 +6843,9 @@
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/70008f86-0725-4ce7-a633-cd2f4209dadc",
         "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/9a14fa6a-0785-4a27-a4d3-0482451cf493"
       },
-      "books": [],
+      "books": [
+        "列王紀上"
+      ],
       "start": "2026-06-14",
       "release_date": "2026-06-12",
       "week_id": "四-2026-25",
@@ -6894,7 +6899,9 @@
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/a30a1f2e-5f0e-4810-8a4a-559a01ae1420",
         "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/25491e6a-3686-4db4-a81f-2bb92dc35a7a"
       },
-      "books": [],
+      "books": [
+        "列王紀上"
+      ],
       "start": "2026-06-21",
       "release_date": "2026-06-19",
       "week_id": "四-2026-26",
@@ -6948,7 +6955,9 @@
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/129a53ab-ed06-4491-8168-6c86910161ae",
         "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/b73a15dc-99f7-46ae-8b96-79ed267cdebc"
       },
-      "books": [],
+      "books": [
+        "列王紀上"
+      ],
       "start": "2026-06-28",
       "release_date": "2026-06-26",
       "week_id": "四-2026-27",
@@ -7002,7 +7011,10 @@
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/bc5b1167-2e29-4494-b836-0dbe3aef5711",
         "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/22938022-fa09-4102-83c2-476f104ce6ba"
       },
-      "books": [],
+      "books": [
+        "列王紀上",
+        "列王紀下"
+      ],
       "start": "2026-07-05",
       "release_date": "2026-07-03",
       "week_id": "四-2026-28",
@@ -7056,7 +7068,9 @@
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/65f0d986-e15b-4315-9c2e-f0e365899a82",
         "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/ae35aafc-b6d9-4e80-9ef5-0d7f157b90f5"
       },
-      "books": [],
+      "books": [
+        "列王紀下"
+      ],
       "start": "2026-07-12",
       "release_date": "2026-07-10",
       "week_id": "四-2026-29",
@@ -7110,7 +7124,9 @@
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/f9cec56f-863a-47d3-8666-75d65c224a16",
         "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/b2edc492-1e64-4e61-96cf-2f750ac965b8"
       },
-      "books": [],
+      "books": [
+        "列王紀下"
+      ],
       "start": "2026-07-19",
       "release_date": "2026-07-17",
       "week_id": "四-2026-30",
@@ -7164,7 +7180,9 @@
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/952a86c3-c17f-415f-a8eb-6f0a7d43451f",
         "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/659e3227-9595-4bfd-890e-9b4de053a783"
       },
-      "books": [],
+      "books": [
+        "列王紀下"
+      ],
       "start": "2026-07-26",
       "release_date": "2026-07-24",
       "week_id": "四-2026-31",
@@ -7217,7 +7235,9 @@
         "導讀影片": "https://www.youtube.com/watch?v=o9iG04f0h44",
         "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/17c6ab69-1117-4b16-be1c-d38abd4c909d"
       },
-      "books": [],
+      "books": [
+        "列王紀下"
+      ],
       "start": "2026-08-02",
       "release_date": "2026-07-31",
       "week_id": "四-2026-32",
@@ -11293,7 +11313,7 @@
       "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/bf3e6de5-5eae-487d-8bd1-d64959767201"
     }
   },
-  "checkin": "https://2wtptgzdvbrcapdinnlau7.streamlit.app/",
+  "checkin": "https://church-attendance-prod.pages.dev/index.html?project=bible",
   "podcast_titles": {
     "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/be3e2105-b6dc-4838-965b-1ed26039eea2": "第五十二周逐節註解-啟示錄16章-20章",
     "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/1bf20da2-b489-4290-8875-46f0bbe50642": "第五十一周逐節註解-啟示錄12章7節-15章",
