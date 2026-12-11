@@ -2,7 +2,7 @@
   "schema": 1,
   "week": "四-2027-02",
   "release_date": "2027-01-01",
-  "checked_at": "2026-12-05T15:33:00.769205+08:00",
+  "checked_at": "2026-12-11T22:21:24.930548+08:00",
   "scope": "local_snapshot",
   "rows": [
     {
@@ -18,7 +18,7 @@
     {
       "item": "導讀影片",
       "status": "本機備妥",
-      "action": "已排程，等待自動公開：2027-01-01 04:00 台灣時間"
+      "action": "已排程，等待自動公開：2027-01-01 00:00 台灣時間"
     },
     {
       "item": "導讀影片網站連結",
@@ -27,12 +27,12 @@
     },
     {
       "item": "導讀 Podcast",
-      "status": "缺項",
+      "status": "本機備妥",
       "action": "同步影音"
     },
     {
       "item": "以斯拉記｜認識經書影片",
-      "status": "缺項",
+      "status": "本機備妥",
       "action": "同步影音"
     },
     {
@@ -42,13 +42,23 @@
     },
     {
       "item": "雙人 Podcast 網站連結",
-      "status": "缺項",
+      "status": "本機備妥",
       "action": "同步影音"
     },
     {
+      "item": "逐節註解 Podcast",
+      "status": "本機備妥",
+      "action": "Podcast RSS"
+    },
+    {
+      "item": "雙人 Podcast 經節涵蓋",
+      "status": "本機備妥",
+      "action": "Podcast RSS"
+    },
+    {
       "item": "LINE 進度圖片",
-      "status": "缺項",
-      "action": "產生進度圖片／雲端部署"
+      "status": "待驗證",
+      "action": "上傳當周圖片時沿用既有 PNG"
     },
     {
       "item": "讀經簽到連結",

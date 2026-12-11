@@ -2,7 +2,7 @@
   "schema": 1,
   "week": "四-2027-08",
   "release_date": "2027-02-12",
-  "checked_at": "2026-12-05T15:33:00.796587+08:00",
+  "checked_at": "2026-12-11T22:21:24.972696+08:00",
   "scope": "local_snapshot",
   "rows": [
     {
@@ -48,7 +48,7 @@
     {
       "item": "LINE 進度圖片",
       "status": "缺項",
-      "action": "產生進度圖片／雲端部署"
+      "action": "確認既有 PNG 存放位置"
     },
     {
       "item": "讀經簽到連結",

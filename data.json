@@ -8331,11 +8331,7 @@
       "start": "2026-12-13",
       "release_date": "2026-12-11",
       "week_id": "四-2026-51",
-      "text": "",
-      "scheduled_guide": {
-        "video_id": "wiASQy_k6OY",
-        "publish_at": "2026-12-10T20:00:00+00:00"
-      }
+      "text": ""
     },
     {
       "id": "四-2026-52",
@@ -8393,7 +8389,7 @@
       "text": "",
       "scheduled_guide": {
         "video_id": "a1w1tOc_euo",
-        "publish_at": "2026-12-17T20:00:00+00:00"
+        "publish_at": "2026-12-17T16:00:00+00:00"
       }
     },
     {
@@ -8439,7 +8435,11 @@
           "day_id": "四-2027-01:2027-01-02"
         }
       ],
-      "resources": {},
+      "resources": {
+        "逐節註解 Podcast 1": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/a5e018c5-b195-471f-a341-9f9708926b20",
+        "逐節註解 Podcast 2": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/a80a181e-7755-46e4-8ffe-cee50c0d2af4",
+        "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/56a06ca0-9e46-4f46-8cc9-c089a5b83aca"
+      },
       "books": [
         "以斯拉記",
         "啟示錄"
@@ -8450,7 +8450,7 @@
       "text": "",
       "scheduled_guide": {
         "video_id": "CS9Tq1rGml8",
-        "publish_at": "2026-12-24T20:00:00+00:00"
+        "publish_at": "2026-12-24T16:00:00+00:00"
       }
     },
     {
@@ -8496,7 +8496,10 @@
           "day_id": "四-2027-02:2027-01-09"
         }
       ],
-      "resources": {},
+      "resources": {
+        "逐節註解 Podcast": "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/3c65d496-a750-40d5-b566-0e8db521bc13",
+        "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/85506e20-f663-4c42-8952-6830efbb5bd8"
+      },
       "books": [
         "以斯拉記"
       ],
@@ -8506,7 +8509,7 @@
       "text": "",
       "scheduled_guide": {
         "video_id": "DfyKOW4ibXI",
-        "publish_at": "2026-12-31T20:00:00+00:00"
+        "publish_at": "2026-12-31T16:00:00+00:00"
       }
     },
     {
@@ -8552,7 +8555,9 @@
           "day_id": "四-2027-03:2027-01-16"
         }
       ],
-      "resources": {},
+      "resources": {
+        "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/af9ed0e8-c08d-47fa-b243-abc0508aaacd"
+      },
       "books": [
         "以斯拉記",
         "尼希米記"
@@ -8560,7 +8565,11 @@
       "start": "2027-01-10",
       "release_date": "2027-01-08",
       "week_id": "四-2027-03",
-      "text": ""
+      "text": "",
+      "scheduled_guide": {
+        "video_id": "QGcmu5aWYmo",
+        "publish_at": "2027-01-07T16:00:00+00:00"
+      }
     },
     {
       "id": "四-2027-04",
@@ -11188,15 +11197,23 @@
     },
     "撒母耳記上": {},
     "撒母耳記下": {},
-    "列王紀上": {},
-    "列王紀下": {},
+    "列王紀上": {
+      "認識經書影片": "https://www.youtube.com/watch?v=VcCQH95cVm0",
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/a5bb55ee-9506-47dd-9b77-ef3dda9ae080"
+    },
+    "列王紀下": {
+      "認識經書影片": "https://www.youtube.com/watch?v=VcCQH95cVm0",
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/a5bb55ee-9506-47dd-9b77-ef3dda9ae080"
+    },
     "歷代志上": {},
     "歷代志下": {},
     "以斯拉記": {
-      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215"
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
+      "認識經書影片": "https://www.youtube.com/watch?v=mREOgh1-SaI"
     },
     "尼希米記": {
-      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215"
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/dadc56f8-4554-4192-887a-7b778163e215",
+      "認識經書影片": "https://www.youtube.com/watch?v=mREOgh1-SaI"
     },
     "以斯帖記": {},
     "約伯記": {
@@ -11278,14 +11295,21 @@
     },
     "以弗所書": {},
     "腓立比書": {
-      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/e34f75ff-26a9-44cd-b7e4-a3c070155d23"
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/e34f75ff-26a9-44cd-b7e4-a3c070155d23",
+      "認識經書影片": "https://www.youtube.com/watch?v=OLmtM9o7dWw"
     },
     "歌羅西書": {
       "認識經書影片": "https://www.youtube.com/watch?v=2pJfC7We874",
       "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/56dc61c8-4b50-425b-a85e-67a625377e91"
     },
-    "帖撒羅尼迦前書": {},
-    "帖撒羅尼迦後書": {},
+    "帖撒羅尼迦前書": {
+      "認識經書影片": "https://www.youtube.com/watch?v=UY26ywJFP3E",
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/5c7727f0-a004-4ddb-a470-792f6f5dac97"
+    },
+    "帖撒羅尼迦後書": {
+      "認識經書影片": "https://www.youtube.com/watch?v=UY26ywJFP3E",
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/5c7727f0-a004-4ddb-a470-792f6f5dac97"
+    },
     "提摩太前書": {},
     "提摩太後書": {},
     "提多書": {
@@ -11293,7 +11317,8 @@
       "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/8f33cb54-a9a8-4bc5-82d6-a752120d8e03"
     },
     "腓利門書": {
-      "認識經書影片": "https://www.youtube.com/watch?v=hkH5cvz9KAY"
+      "認識經書影片": "https://www.youtube.com/watch?v=hkH5cvz9KAY",
+      "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/e4144093-3c4e-4a5b-83ea-dc353ff3c8a7"
     },
     "希伯來書": {},
     "雅各書": {},
@@ -11303,8 +11328,12 @@
       "認識經書影片": "https://www.youtube.com/watch?v=VOpDjQAJTdY",
       "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/3507a3c6-259c-47b8-8a33-f3de7165f08e"
     },
-    "約翰二書": {},
-    "約翰三書": {},
+    "約翰二書": {
+      "認識經書影片": "https://www.youtube.com/watch?v=4Njqvk6oEh4"
+    },
+    "約翰三書": {
+      "認識經書影片": "https://www.youtube.com/watch?v=4Njqvk6oEh4"
+    },
     "猶大書": {
       "認識經書影片": "https://www.youtube.com/watch?v=aiqLII6OY1o",
       "認識經書 Podcast": "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/c486a475-53d4-40c2-adfe-08ade3a665ac"
@@ -11462,6 +11491,12 @@
     "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/d4f472a1-67c0-4980-85e5-da5f8f1c963c": "認識彌迦書這本經卷",
     "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/e34f75ff-26a9-44cd-b7e4-a3c070155d23": "認識腓立比書這本經卷",
     "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/a5bb55ee-9506-47dd-9b77-ef3dda9ae080": "認識列王記這本經卷",
-    "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/e217d1a1-1ced-43ff-bdb8-078fc3cb5d13": "認識加拉太書這一本經卷"
+    "https://player.soundon.fm/p/49f6e2a8-a4c8-463c-9c97-7d4e4a8a4188/episodes/e217d1a1-1ced-43ff-bdb8-078fc3cb5d13": "認識加拉太書這一本經卷",
+    "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/3c65d496-a750-40d5-b566-0e8db521bc13": "2027年第02週以斯拉記3章-7章28節逐節註解",
+    "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/a80a181e-7755-46e4-8ffe-cee50c0d2af4": "2027年第01週下以斯拉記1章-2章逐節註解",
+    "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/a5e018c5-b195-471f-a341-9f9708926b20": "2027年第01週上啟示錄21章-22章逐節註解",
+    "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/56a06ca0-9e46-4f46-8cc9-c089a5b83aca": "2027年導讀進度第一周_啟示錄21章至以斯拉記2章",
+    "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/85506e20-f663-4c42-8952-6830efbb5bd8": "2027年導讀進度第二周_以斯拉記3章至7章28節",
+    "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/af9ed0e8-c08d-47fa-b243-abc0508aaacd": "2027年導讀進度第三周_以斯拉記8章至尼希米記2章"
   }
 }
