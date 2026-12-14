@@ -8614,7 +8614,9 @@
           "day_id": "四-2027-04:2027-01-23"
         }
       ],
-      "resources": {},
+      "resources": {
+        "導讀 Podcast": "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/d034949f-8328-4416-a59e-b70348ae210d"
+      },
       "books": [
         "尼希米記"
       ],
@@ -11497,6 +11499,7 @@
     "https://player.soundon.fm/p/28cbcb5d-2a87-4bb8-8b89-a3c2ccae77f8/episodes/a5e018c5-b195-471f-a341-9f9708926b20": "2027年第01週上啟示錄21章-22章逐節註解",
     "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/56a06ca0-9e46-4f46-8cc9-c089a5b83aca": "2027年導讀進度第一周_啟示錄21章至以斯拉記2章",
     "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/85506e20-f663-4c42-8952-6830efbb5bd8": "2027年導讀進度第二周_以斯拉記3章至7章28節",
-    "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/af9ed0e8-c08d-47fa-b243-abc0508aaacd": "2027年導讀進度第三周_以斯拉記8章至尼希米記2章"
+    "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/af9ed0e8-c08d-47fa-b243-abc0508aaacd": "2027年導讀進度第三周_以斯拉記8章至尼希米記2章",
+    "https://player.soundon.fm/p/520fefe3-1e30-4024-bcb1-260d1594bdf7/episodes/d034949f-8328-4416-a59e-b70348ae210d": "2027年導讀進度第四周_尼希米記3章至9章37節"
   }
 }
